@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Widget.App.Button" parent="Widget.Material3.Button">
+        <item name="backgroundTint">@color/amber_primary</item>
+        <item name="android:textColor">@color/text_on_amber</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="Widget.App.TextInputLayout" parent="Widget.Material3.TextInputLayout.OutlinedBox">
+        <item name="boxStrokeColor">@color/text_input_box_stroke</item>
+        <item name="hintTextColor">@color/text_input_box_stroke</item>
+    </style>
+
+    <style name="Theme.App.MaterialAlertDialog" parent="ThemeOverlay.Material3.MaterialAlertDialog">
+        <item name="colorSurface">@color/dark_surface</item>
+        <item name="colorOnSurface">@color/text_primary_dark</item>
+        <item name="buttonBarPositiveButtonStyle">@style/Widget.App.AlertDialog.Button</item>
+        <item name="buttonBarNegativeButtonStyle">@style/Widget.App.AlertDialog.Button</item>
+        <item name="buttonBarNeutralButtonStyle">@style/Widget.App.AlertDialog.Button</item>
+    </style>
+
+    <style name="Widget.App.AlertDialog.Button" parent="Widget.Material3.Button.TextButton.Dialog">
+        <item name="android:textColor">@color/amber_primary</item>
+    </style>
+
+</resources>
